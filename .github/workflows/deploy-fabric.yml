@@ -34,7 +34,7 @@ jobs:
             -H "Content-Type: application/json" \
             -d '{
               "source": "ConfiguredConnection",
-              "connectionId": "6a5a85f8-7d1f-4078-84e8-bf71f62beed9"
+              "connectionId": ${{ secrets.GIT_CONNECTION_ID }}
             }'
             
       - name: Get Git Status
